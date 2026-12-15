@@ -1,6 +1,7 @@
 **DeleteSense wiki**
 
 - [Overview](Home)
+- [Artifact Hub packages](Home#packages-on-artifact-hub)
 - [Installation](Installation)
 - [Architecture and data model](Architecture)
 - [Operations](Operations)

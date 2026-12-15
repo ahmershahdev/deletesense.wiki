@@ -23,6 +23,17 @@ webhook for watched dependency graphs, or the Kubewarden policy for direct refer
 | See what shipped | [Changelog](Changelog) |
 | Review implementation status | [Project roadmap](https://github.com/ahmershahdev/deletesense/blob/main/docs/roadmap.md) |
 
+## Packages on Artifact Hub
+
+| [Krew plugin][catalog-krew] | [Helm chart][catalog-helm] | [Kubewarden policy][catalog-policy] |
+| --- | --- | --- |
+| [![DeleteSense Krew logo](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/package-logos/krew.svg)][catalog-krew] | [![DeleteSense Helm logo](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/package-logos/helm.svg)][catalog-helm] | [![DeleteSense Kubewarden logo](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/package-logos/kubewarden.svg)][catalog-policy] |
+| Preview deletions with kubectl. | Deploy the admission webhook. | Protect direct references with Kubewarden. |
+
+[catalog-krew]: https://artifacthub.io/packages/krew/deletesense-krew/deletesense
+[catalog-helm]: https://artifacthub.io/packages/helm/deletesense-helm/deletesense
+[catalog-policy]: https://artifacthub.io/packages/kubewarden/deletesense-kubewarden/deletesense
+
 ## Explore the website
 
 The demo uses a sample checkout application to show when a deletion takes effect and which resource fields refer to it.
@@ -33,3 +44,8 @@ The screenshots show the sample running through the Cloudflare Worker.
 | ![Secret deletion preview with three dependent workloads](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/generated/secret-restart.png) | ![Service deletion preview with an Ingress backend reference](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/generated/service-impact.png) |
 | **ConfigMap · degraded behavior** | **Installation guide** |
 | ![ConfigMap deletion preview with an optional workload reference](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/generated/configmap-impact.png) | ![Website guide with Krew installation and first preview commands](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/generated/installation-guide.png) |
+
+## Maintainer
+
+[Syed Ahmer Shah](https://ahmershah.dev/) maintains DeleteSense.
+For project and package support, contact [support@ahmershah.dev](mailto:support@ahmershah.dev).
