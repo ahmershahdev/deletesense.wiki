@@ -6,6 +6,10 @@
 - [Architecture and data model](Architecture)
 - [Operations](Operations)
 - [Changelog](Changelog)
+- [Portfolio project](https://ahmershah.dev/projects/deletesense)
+- [Walkthrough](https://ahmershah.dev/projects/deletesense/walkthrough-720.mp4)
+- [Technical article](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails)
+- [Case study](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact)
 
 **Project**
 

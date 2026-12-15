@@ -45,6 +45,15 @@ The screenshots show the sample running through the Cloudflare Worker.
 | **ConfigMap · degraded behavior** | **Installation guide** |
 | ![ConfigMap deletion preview with an optional workload reference](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/generated/configmap-impact.png) | ![Website guide with Krew installation and first preview commands](https://raw.githubusercontent.com/ahmershahdev/deletesense/main/docs/media/generated/installation-guide.png) |
 
+## Project walkthrough and write-ups
+
+| Resource | What it covers |
+| --- | --- |
+| [Portfolio project](https://ahmershah.dev/projects/deletesense) | Screenshots, engineering decisions, and all three packages. |
+| [Narrated walkthrough](https://ahmershah.dev/projects/deletesense/walkthrough-720.mp4) | The public impact preview and a recorded Secret deletion in kind. |
+| [Technical article](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails) | Why an existing Pod can stay Ready while a new Pod fails, and how to test both outcomes. |
+| [Engineering case study](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact) | Reference modeling, incomplete reads, admission trade-offs, and lessons from publishing. |
+
 ## Maintainer
 
 [Syed Ahmer Shah](https://ahmershah.dev/) maintains DeleteSense.
